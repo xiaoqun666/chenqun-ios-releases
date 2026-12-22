@@ -9,17 +9,17 @@
       "bundleIdentifier": "com.xiaoqun.chenqun",
       "developerName": "xiaoqun",
       "subtitle": "合约信号 · 胜率复盘 · 实时 K 线",
-      "localizedDescription": "1. 新增本地磁盘缓存：Discord 频道消息（每频道最近 500 条）、代理图片/头像（200MB LRU 自动淘汰）及信号/胜率快照本地持久化，点进频道 0ms 秒开\n2. 优化编辑消息同步：实时流与重新进入频道时按 messageId 覆写最新正文，离线期间编辑且 seq 不变的消息也能自动校准同步并保留编辑前原文\n3. 设置页新增「通用」入口：支持查看各分类缓存真实大小、按分类清除或一键清除全部缓存，同时收纳外观与刷新率监测设置",
+      "localizedDescription": "1. Discord 图片因 CDN 签名过期加载失败时，自动向采集器重新采集最新附件 URL 并重载（支持旧历史单条精准回采 + 频道最新 30 条兜底），同时支持点击手动重新采集\n2. 进入频道时后台静默刷新最新 30 条消息签名 URL（对齐采集器网页版）\n3. Discord 图片磁盘缓存键剥离时效签名参数，加载过一次后即使原链接过期也可本地秒开",
       "iconURL": "https://raw.githubusercontent.com/xiaoqun666/chenqun-ios-releases/main/icon.png",
       "tintColor": "007AFF",
       "versions": [
         {
-          "version": "0.4.10",
-          "buildVersion": "15",
-          "date": "2026-12-22T17:21:30Z",
-          "localizedDescription": "1. 新增本地磁盘缓存：Discord 频道消息（每频道最近 500 条）、代理图片/头像（200MB LRU 自动淘汰）及信号/胜率快照本地持久化，点进频道 0ms 秒开\n2. 优化编辑消息同步：实时流与重新进入频道时按 messageId 覆写最新正文，离线期间编辑且 seq 不变的消息也能自动校准同步并保留编辑前原文\n3. 设置页新增「通用」入口：支持查看各分类缓存真实大小、按分类清除或一键清除全部缓存，同时收纳外观与刷新率监测设置",
-          "downloadURL": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.10-b15/Chenqun-unsigned.ipa",
-          "size": 3498303,
+          "version": "0.4.11",
+          "buildVersion": "16",
+          "date": "2026-12-22T17:42:11Z",
+          "localizedDescription": "1. Discord 图片因 CDN 签名过期加载失败时，自动向采集器重新采集最新附件 URL 并重载（支持旧历史单条精准回采 + 频道最新 30 条兜底），同时支持点击手动重新采集\n2. 进入频道时后台静默刷新最新 30 条消息签名 URL（对齐采集器网页版）\n3. Discord 图片磁盘缓存键剥离时效签名参数，加载过一次后即使原链接过期也可本地秒开",
+          "downloadURL": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.11-b16/Chenqun-unsigned.ipa",
+          "size": 3540991,
           "minOSVersion": "17.0"
         }
       ]

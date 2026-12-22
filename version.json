@@ -1,10 +1,10 @@
 {
-  "version": "0.4.2",
-  "build": 7,
+  "version": "0.4.3",
+  "build": 8,
   "force": false,
-  "notes": "1. 新增应用内自动检测更新与一键下载 IPA / 订阅软件源\n2. 兼容 iOS 17~26 并接入全新应用图标\n3. 支持我的仓位同车标识、长按编辑/设胜负/删除及单指拖右侧价格轴缩放",
-  "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.2-b7/Chenqun-unsigned.ipa",
-  "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.2-b7",
+  "notes": "1. 启用全局 120Hz ProMotion 高刷支持；2. 同屏/看全图三档自动适配 K 线可视区域，不再被抽屉或顶栏遮挡；3. 首屏 K 线增至 500 根并支持左滑自动无限向前加载历史 K 线",
+  "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.3-b8/Chenqun-unsigned.ipa",
+  "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.3-b8",
   "source_url": "https://raw.githubusercontent.com/xiaoqun666/chenqun-ios-releases/main/apps.json",
-  "updated_at": "2026-12-22T07:34:00Z"
+  "updated_at": "2026-12-22T07:46:46Z"
 }

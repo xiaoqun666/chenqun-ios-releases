@@ -9,17 +9,17 @@
       "bundleIdentifier": "com.xiaoqun.chenqun",
       "developerName": "xiaoqun",
       "subtitle": "合约信号 · 胜率复盘 · 实时 K 线",
-      "localizedDescription": "1. 启用全局 120Hz ProMotion 高刷支持；2. 同屏/看全图三档自动适配 K 线可视区域，不再被抽屉或顶栏遮挡；3. 首屏 K 线增至 500 根并支持左滑自动无限向前加载历史 K 线",
+      "localizedDescription": "1. 胜率页支持按月/按周切换历史周期与榜单排序（顶部原生双 Menu）\n2. KOL 档案右上角新增「发言」半屏/全屏原生抽屉，支持关键词搜索、按日分组、附件大图预览与双指缩放",
       "iconURL": "https://raw.githubusercontent.com/xiaoqun666/chenqun-ios-releases/main/icon.png",
       "tintColor": "007AFF",
       "versions": [
         {
-          "version": "0.4.3",
-          "buildVersion": "8",
-          "date": "2026-12-22T07:46:46Z",
-          "localizedDescription": "1. 启用全局 120Hz ProMotion 高刷支持；2. 同屏/看全图三档自动适配 K 线可视区域，不再被抽屉或顶栏遮挡；3. 首屏 K 线增至 500 根并支持左滑自动无限向前加载历史 K 线",
-          "downloadURL": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.3-b8/Chenqun-unsigned.ipa",
-          "size": 2819064,
+          "version": "0.4.4",
+          "buildVersion": "9",
+          "date": "2026-12-22T11:59:31Z",
+          "localizedDescription": "1. 胜率页支持按月/按周切换历史周期与榜单排序（顶部原生双 Menu）\n2. KOL 档案右上角新增「发言」半屏/全屏原生抽屉，支持关键词搜索、按日分组、附件大图预览与双指缩放",
+          "downloadURL": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.4-b9/Chenqun-unsigned.ipa",
+          "size": 2938065,
           "minOSVersion": "17.0"
         }
       ]

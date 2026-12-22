@@ -1,10 +1,10 @@
 {
-  "version": "0.4.3",
-  "build": 8,
+  "version": "0.4.4",
+  "build": 9,
   "force": false,
-  "notes": "1. 启用全局 120Hz ProMotion 高刷支持；2. 同屏/看全图三档自动适配 K 线可视区域，不再被抽屉或顶栏遮挡；3. 首屏 K 线增至 500 根并支持左滑自动无限向前加载历史 K 线",
-  "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.3-b8/Chenqun-unsigned.ipa",
-  "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.3-b8",
+  "notes": "1. 胜率页支持按月/按周切换历史周期与榜单排序（顶部原生双 Menu）\n2. KOL 档案右上角新增「发言」半屏/全屏原生抽屉，支持关键词搜索、按日分组、附件大图预览与双指缩放",
+  "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.4-b9/Chenqun-unsigned.ipa",
+  "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.4-b9",
   "source_url": "https://raw.githubusercontent.com/xiaoqun666/chenqun-ios-releases/main/apps.json",
-  "updated_at": "2026-12-22T07:46:46Z"
+  "updated_at": "2026-12-22T11:59:31Z"
 }

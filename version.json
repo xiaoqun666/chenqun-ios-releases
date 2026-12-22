@@ -1,10 +1,10 @@
 {
-  "version": "0.4.6",
-  "build": 11,
+  "version": "0.4.7",
+  "build": 12,
   "force": false,
-  "notes": "1. 接入币安 U 本位合约实时行情 WebSocket（@miniTicker + 主币种 @aggTrade），价格与 K 线最新蜡烛实时跳动，告别 5 秒轮询延迟\n2. 修复切后台 1~2 分钟回前台假在线不重连问题：后台超 15 秒回前台自动秒重建业务与行情长连接，并自动补刷信号与最新 K 线",
-  "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.6-b11/Chenqun-unsigned.ipa",
-  "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.6-b11",
+  "notes": "1. 新增原生 Discord 只读「频道」Tab（需具备 discord 权限）：左侧服务器 Rail + 分组频道目录 + 常用置顶 + SSE 实时消息流 + 历史翻页 + 附件大图双指缩放灯箱\n2. 交易所持仓条接入实时行情本地计算 ROI，实时跳动无延迟\n3. 信号卡片新增主流币种图标角标与做多/做空方向色强化",
+  "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.7-b12/Chenqun-unsigned.ipa",
+  "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.7-b12",
   "source_url": "https://raw.githubusercontent.com/xiaoqun666/chenqun-ios-releases/main/apps.json",
-  "updated_at": "2026-12-22T14:24:37Z"
+  "updated_at": "2026-12-22T16:14:41Z"
 }

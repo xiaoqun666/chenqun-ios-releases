@@ -1,10 +1,10 @@
 {
-  "version": "0.4.8",
-  "build": 13,
+  "version": "0.4.9",
+  "build": 14,
   "force": false,
-  "notes": "Discord 频道页对齐网页端可见服务器白名单，默认仅显示配置的 3 个服务器，并自动同步云端白名单设置",
-  "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.8-b13/Chenqun-unsigned.ipa",
-  "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.8-b13",
+  "notes": "1. 底部「频道」Tab 常驻显示；2. 账号未开通 Discord 权限时展示静态骨架 + 磨砂毛玻璃锁定提示卡，不触发任何频道请求，并支持一键重新检测权限即时解锁；3. 频道列表对齐网页端默认 3 个可见服务器白名单",
+  "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.9-b14/Chenqun-unsigned.ipa",
+  "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.9-b14",
   "source_url": "https://raw.githubusercontent.com/xiaoqun666/chenqun-ios-releases/main/apps.json",
-  "updated_at": "2026-12-22T16:34:47Z"
+  "updated_at": "2026-12-22T16:38:52Z"
 }

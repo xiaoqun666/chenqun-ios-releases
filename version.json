@@ -1,10 +1,10 @@
 {
-  "version": "0.4.4",
-  "build": 9,
+  "version": "0.4.5",
+  "build": 10,
   "force": false,
-  "notes": "1. 胜率页支持按月/按周切换历史周期与榜单排序（顶部原生双 Menu）\n2. KOL 档案右上角新增「发言」半屏/全屏原生抽屉，支持关键词搜索、按日分组、附件大图预览与双指缩放",
-  "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.4-b9/Chenqun-unsigned.ipa",
-  "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.4-b9",
+  "notes": "1. 解锁 K 线 WKWebView 的 120Hz ProMotion 渲染上限（关闭 WebKit 60fps 限制）\n2. 新增全局按需 120Hz 触控调度并优化信号抽屉合成性能，慢拖与动画不再被降档至 80Hz\n3. 「设置 → 关于与更新」新增实时 FPS 悬浮开关，可直观查看原生 UI 与 K 线实时帧率\n4. 优化检查更新逻辑，发布后自动刷新 CDN 缓存并并发读取最新清单",
+  "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.5-b10/Chenqun-unsigned.ipa",
+  "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.5-b10",
   "source_url": "https://raw.githubusercontent.com/xiaoqun666/chenqun-ios-releases/main/apps.json",
-  "updated_at": "2026-12-22T11:59:31Z"
+  "updated_at": "2026-12-22T13:46:47Z"
 }

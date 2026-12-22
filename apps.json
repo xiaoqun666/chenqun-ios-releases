@@ -1,0 +1,28 @@
+{
+  "name": "晨群聚合 iOS 发布源",
+  "identifier": "com.xiaoqun.chenqun.source",
+  "subtitle": "晨群聚合原生 iOS 客户端自动更新源",
+  "iconURL": "https://raw.githubusercontent.com/xiaoqun666/chenqun-ios-releases/main/icon.png",
+  "apps": [
+    {
+      "name": "晨群聚合",
+      "bundleIdentifier": "com.xiaoqun.chenqun",
+      "developerName": "xiaoqun",
+      "subtitle": "合约信号 · 胜率复盘 · 实时 K 线",
+      "localizedDescription": "1. 新增应用内自动检测更新与一键下载 IPA / 订阅软件源\n2. 兼容 iOS 17~26 并接入全新应用图标\n3. 支持我的仓位同车标识、长按编辑/设胜负/删除及单指拖右侧价格轴缩放",
+      "iconURL": "https://raw.githubusercontent.com/xiaoqun666/chenqun-ios-releases/main/icon.png",
+      "tintColor": "007AFF",
+      "versions": [
+        {
+          "version": "0.4.2",
+          "buildVersion": "7",
+          "date": "2026-12-22T07:34:00Z",
+          "localizedDescription": "1. 新增应用内自动检测更新与一键下载 IPA / 订阅软件源\n2. 兼容 iOS 17~26 并接入全新应用图标\n3. 支持我的仓位同车标识、长按编辑/设胜负/删除及单指拖右侧价格轴缩放",
+          "downloadURL": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.2-b7/Chenqun-unsigned.ipa",
+          "size": 2798666,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ]
+}

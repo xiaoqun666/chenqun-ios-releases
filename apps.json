@@ -9,17 +9,17 @@
       "bundleIdentifier": "com.xiaoqun.chenqun",
       "developerName": "xiaoqun",
       "subtitle": "合约信号 · 胜率复盘 · 实时 K 线",
-      "localizedDescription": "1. Discord 图片因 CDN 签名过期加载失败时，自动向采集器重新采集最新附件 URL 并重载（支持旧历史单条精准回采 + 频道最新 30 条兜底），同时支持点击手动重新采集\n2. 进入频道时后台静默刷新最新 30 条消息签名 URL（对齐采集器网页版）\n3. Discord 图片磁盘缓存键剥离时效签名参数，加载过一次后即使原链接过期也可本地秒开",
+      "localizedDescription": "1. 彻底修复 Discord 频道图片溢出屏幕与矮图被强行放大裁切，按原图真实比例精致展示\n2. 对齐 Discord 原版消息头排列（长昵称截断 + APP 徽标 + 完整日期时间）\n3. 支持 @身份组/@用户/#频道 紫蓝高亮胶囊、Embed 左色条卡片与引用卡片\n4. 进入频道聊天页自动隐藏底部 TabBar，底部消息不再被遮挡",
       "iconURL": "https://raw.githubusercontent.com/xiaoqun666/chenqun-ios-releases/main/icon.png",
       "tintColor": "007AFF",
       "versions": [
         {
-          "version": "0.4.11",
-          "buildVersion": "16",
-          "date": "2026-12-22T17:42:11Z",
-          "localizedDescription": "1. Discord 图片因 CDN 签名过期加载失败时，自动向采集器重新采集最新附件 URL 并重载（支持旧历史单条精准回采 + 频道最新 30 条兜底），同时支持点击手动重新采集\n2. 进入频道时后台静默刷新最新 30 条消息签名 URL（对齐采集器网页版）\n3. Discord 图片磁盘缓存键剥离时效签名参数，加载过一次后即使原链接过期也可本地秒开",
-          "downloadURL": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.11-b16/Chenqun-unsigned.ipa",
-          "size": 3540991,
+          "version": "0.4.12",
+          "buildVersion": "17",
+          "date": "2026-12-22T18:19:22Z",
+          "localizedDescription": "1. 彻底修复 Discord 频道图片溢出屏幕与矮图被强行放大裁切，按原图真实比例精致展示\n2. 对齐 Discord 原版消息头排列（长昵称截断 + APP 徽标 + 完整日期时间）\n3. 支持 @身份组/@用户/#频道 紫蓝高亮胶囊、Embed 左色条卡片与引用卡片\n4. 进入频道聊天页自动隐藏底部 TabBar，底部消息不再被遮挡",
+          "downloadURL": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.12-b17/Chenqun-unsigned.ipa",
+          "size": 3583773,
           "minOSVersion": "17.0"
         }
       ]

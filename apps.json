@@ -9,17 +9,17 @@
       "bundleIdentifier": "com.xiaoqun.chenqun",
       "developerName": "xiaoqun",
       "subtitle": "合约信号 · 胜率复盘 · 实时 K 线",
-      "localizedDescription": "1. 全新 iOS 26 液态玻璃「软件更新」中心（设置 → 软件更新），内置完整历次版本更新历史时间线\n2. 支持导入个人 .p12 签名证书与 .mobileprovision 描述文件（加密存本机钥匙串，导入自动本地验密）\n3. 点击底部液态玻璃「现在更新」胶囊，通过自有服务器实时签名并直接唤起 iOS 原生覆盖安装弹窗，保留登录态、设置与本地缓存",
+      "localizedDescription": "1. 修复「自签安装证书」页面点击导入 .p12 证书时文件选择器无法弹出或 .p12 文件置灰不可选的问题\n2. 统一使用单个文件选择器与顶层 UTType.item，确保 .p12 与 .mobileprovision 均可稳定点选并自动本地验密",
       "iconURL": "https://raw.githubusercontent.com/xiaoqun666/chenqun-ios-releases/main/icon.png",
       "tintColor": "007AFF",
       "versions": [
         {
-          "version": "0.4.14",
-          "buildVersion": "19",
-          "date": "2026-12-23T08:30:00Z",
-          "localizedDescription": "1. 全新 iOS 26 液态玻璃「软件更新」中心（设置 → 软件更新），内置完整历次版本更新历史时间线\n2. 支持导入个人 .p12 签名证书与 .mobileprovision 描述文件（加密存本机钥匙串，导入自动本地验密）\n3. 点击底部液态玻璃「现在更新」胶囊，通过自有服务器实时签名并直接唤起 iOS 原生覆盖安装弹窗，保留登录态、设置与本地缓存",
-          "downloadURL": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.14-b19/Chenqun-unsigned.ipa",
-          "size": 3945198,
+          "version": "0.4.15",
+          "buildVersion": "20",
+          "date": "2026-12-23T09:04:27Z",
+          "localizedDescription": "1. 修复「自签安装证书」页面点击导入 .p12 证书时文件选择器无法弹出或 .p12 文件置灰不可选的问题\n2. 统一使用单个文件选择器与顶层 UTType.item，确保 .p12 与 .mobileprovision 均可稳定点选并自动本地验密",
+          "downloadURL": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.15-b20/Chenqun-unsigned.ipa",
+          "size": 3943730,
           "minOSVersion": "17.0"
         }
       ]

@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.4.15",
+    "build": 20,
+    "force": false,
+    "notes": "1. 修复「自签安装证书」页面点击导入 .p12 证书时文件选择器无法弹出或 .p12 文件置灰不可选的问题\n2. 统一使用单个文件选择器与顶层 UTType.item，确保 .p12 与 .mobileprovision 均可稳定点选并自动本地验密",
+    "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.15-b20/Chenqun-unsigned.ipa",
+    "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.15-b20",
+    "size_bytes": 3943730,
+    "updated_at": "2026-12-23T09:04:27Z"
+  },
+  {
     "version": "0.4.14",
     "build": 19,
     "force": false,

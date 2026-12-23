@@ -1,11 +1,11 @@
 {
-  "version": "0.4.15",
-  "build": 20,
+  "version": "0.4.16",
+  "build": 21,
   "force": false,
-  "notes": "1. 修复「自签安装证书」页面点击导入 .p12 证书时文件选择器无法弹出或 .p12 文件置灰不可选的问题\n2. 统一使用单个文件选择器与顶层 UTType.item，确保 .p12 与 .mobileprovision 均可稳定点选并自动本地验密",
-  "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.15-b20/Chenqun-unsigned.ipa",
-  "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.15-b20",
+  "notes": "1. 将自签证书文件导入改用原生 UIKit UIDocumentPickerViewController (asCopy: true)，彻底解决在「文件」App 点选 .p12 后不回调、不返回 App 的问题\n2. 选中 .p12 / .mobileprovision 后实时显示已选文件名与体积，导入更直观",
+  "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.16-b21/Chenqun-unsigned.ipa",
+  "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.16-b21",
   "source_url": "https://raw.githubusercontent.com/xiaoqun666/chenqun-ios-releases/main/apps.json",
-  "size_bytes": 3943730,
-  "updated_at": "2026-12-23T09:04:27Z"
+  "size_bytes": 3950891,
+  "updated_at": "2026-12-23T09:33:50Z"
 }

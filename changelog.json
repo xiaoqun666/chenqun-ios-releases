@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.4.16",
+    "build": 21,
+    "force": false,
+    "notes": "1. 将自签证书文件导入改用原生 UIKit UIDocumentPickerViewController (asCopy: true)，彻底解决在「文件」App 点选 .p12 后不回调、不返回 App 的问题\n2. 选中 .p12 / .mobileprovision 后实时显示已选文件名与体积，导入更直观",
+    "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.16-b21/Chenqun-unsigned.ipa",
+    "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.16-b21",
+    "size_bytes": 3950891,
+    "updated_at": "2026-12-23T09:33:50Z"
+  },
+  {
     "version": "0.4.15",
     "build": 20,
     "force": false,

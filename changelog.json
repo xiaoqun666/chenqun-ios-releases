@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.4.18",
+    "build": 23,
+    "force": false,
+    "notes": "1. 信号页卡片、筛选条与主图 K 线气泡清晰区分「已入场」与「未入场」：未入场单改显「差 X.XX%」与虚线进度条，距入场 <1% 暖橙高亮「快到位」，并在待入场筛选下自动按最接近入场排序\n2. 历史已结算订单详情页 K 线补全贯穿发单时间竖线、KOL 头像气泡与结算点浮标，自动拉取覆盖发单~结算的历史区间并居中定焦，支持一键「定位发单」\n3. 详情页头部新增发单时间 / 结算时间（或入场状态） / 持仓耗时信息条，并修复 entry_touched 默认值与数值型布尔解码",
+    "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.18-b23/Chenqun-unsigned.ipa",
+    "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.18-b23",
+    "size_bytes": 3994600,
+    "updated_at": "2026-12-23T13:50:04Z"
+  },
+  {
     "version": "0.4.17",
     "build": 22,
     "force": false,

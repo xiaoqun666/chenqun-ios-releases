@@ -1,11 +1,11 @@
 {
-  "version": "0.4.16",
-  "build": 21,
+  "version": "0.4.17",
+  "build": 22,
   "force": false,
-  "notes": "1. 将自签证书文件导入改用原生 UIKit UIDocumentPickerViewController (asCopy: true)，彻底解决在「文件」App 点选 .p12 后不回调、不返回 App 的问题\n2. 选中 .p12 / .mobileprovision 后实时显示已选文件名与体积，导入更直观",
-  "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.16-b21/Chenqun-unsigned.ipa",
-  "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.16-b21",
+  "notes": "1. 兼容 OpenSSL 3 (PBES2/AES-256) 导出的 .p12 证书，修复 iOS Security 框架返回错误码 -26275 误拦截的问题\n2. 降级解析时自动从 .mobileprovision 的 DeveloperCertificates 提取证书名称与到期时间",
+  "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.17-b22/Chenqun-unsigned.ipa",
+  "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.17-b22",
   "source_url": "https://raw.githubusercontent.com/xiaoqun666/chenqun-ios-releases/main/apps.json",
-  "size_bytes": 3950891,
-  "updated_at": "2026-12-23T09:33:50Z"
+  "size_bytes": 3952368,
+  "updated_at": "2026-12-23T09:42:44Z"
 }

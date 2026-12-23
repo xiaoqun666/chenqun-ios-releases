@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.4.17",
+    "build": 22,
+    "force": false,
+    "notes": "1. 兼容 OpenSSL 3 (PBES2/AES-256) 导出的 .p12 证书，修复 iOS Security 框架返回错误码 -26275 误拦截的问题\n2. 降级解析时自动从 .mobileprovision 的 DeveloperCertificates 提取证书名称与到期时间",
+    "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.17-b22/Chenqun-unsigned.ipa",
+    "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.17-b22",
+    "size_bytes": 3952368,
+    "updated_at": "2026-12-23T09:42:44Z"
+  },
+  {
     "version": "0.4.16",
     "build": 21,
     "force": false,

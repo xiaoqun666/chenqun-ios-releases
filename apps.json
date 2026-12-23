@@ -9,17 +9,17 @@
       "bundleIdentifier": "com.xiaoqun.chenqun",
       "developerName": "xiaoqun",
       "subtitle": "合约信号 · 胜率复盘 · 实时 K 线",
-      "localizedDescription": "1. 大图预览全面升级 UIScrollView 缩放平移：支持双指缩放、双击定点放大与放大后单指自由拖动（覆盖频道大图、KOL 历史发言与信号附图）\n2. 修复胜率历史订单改价/改判/删单无效问题：已结算单走 update_signal_trade_prices 改入场/出场价并重算盈亏，解除详情页双 Sheet 冲突，支持历史订单长按菜单并实时联动刷新榜单与曲线\n3. 积分曲线 1:1 严格对齐网页端：初始 1000 分（BTC/ETH 100 点、其它 50 点），支持「无杠杆 / 杠杆」切换、止盈分档加权、单日聚合与节点手动点选/步进查看详细交易数据",
+      "localizedDescription": "1. 全新 iOS 26 液态玻璃「软件更新」中心（设置 → 软件更新），内置完整历次版本更新历史时间线\n2. 支持导入个人 .p12 签名证书与 .mobileprovision 描述文件（加密存本机钥匙串，导入自动本地验密）\n3. 点击底部液态玻璃「现在更新」胶囊，通过自有服务器实时签名并直接唤起 iOS 原生覆盖安装弹窗，保留登录态、设置与本地缓存",
       "iconURL": "https://raw.githubusercontent.com/xiaoqun666/chenqun-ios-releases/main/icon.png",
       "tintColor": "007AFF",
       "versions": [
         {
-          "version": "0.4.13",
-          "buildVersion": "18",
-          "date": "2026-12-23T06:07:56Z",
-          "localizedDescription": "1. 大图预览全面升级 UIScrollView 缩放平移：支持双指缩放、双击定点放大与放大后单指自由拖动（覆盖频道大图、KOL 历史发言与信号附图）\n2. 修复胜率历史订单改价/改判/删单无效问题：已结算单走 update_signal_trade_prices 改入场/出场价并重算盈亏，解除详情页双 Sheet 冲突，支持历史订单长按菜单并实时联动刷新榜单与曲线\n3. 积分曲线 1:1 严格对齐网页端：初始 1000 分（BTC/ETH 100 点、其它 50 点），支持「无杠杆 / 杠杆」切换、止盈分档加权、单日聚合与节点手动点选/步进查看详细交易数据",
-          "downloadURL": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.13-b18/Chenqun-unsigned.ipa",
-          "size": 3741018,
+          "version": "0.4.14",
+          "buildVersion": "19",
+          "date": "2026-12-23T08:30:00Z",
+          "localizedDescription": "1. 全新 iOS 26 液态玻璃「软件更新」中心（设置 → 软件更新），内置完整历次版本更新历史时间线\n2. 支持导入个人 .p12 签名证书与 .mobileprovision 描述文件（加密存本机钥匙串，导入自动本地验密）\n3. 点击底部液态玻璃「现在更新」胶囊，通过自有服务器实时签名并直接唤起 iOS 原生覆盖安装弹窗，保留登录态、设置与本地缓存",
+          "downloadURL": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.14-b19/Chenqun-unsigned.ipa",
+          "size": 3945198,
           "minOSVersion": "17.0"
         }
       ]

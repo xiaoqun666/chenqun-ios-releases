@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.4.14",
+    "build": 19,
+    "force": false,
+    "notes": "1. 全新 iOS 26 液态玻璃「软件更新」中心（设置 → 软件更新），内置完整历次版本更新历史时间线\n2. 支持导入个人 .p12 签名证书与 .mobileprovision 描述文件（加密存本机钥匙串，导入自动本地验密）\n3. 点击底部液态玻璃「现在更新」胶囊，通过自有服务器实时签名并直接唤起 iOS 原生覆盖安装弹窗，保留登录态、设置与本地缓存",
+    "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.14-b19/Chenqun-unsigned.ipa",
+    "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.14-b19",
+    "size_bytes": 3945198,
+    "updated_at": "2026-12-23T08:30:00Z"
+  },
+  {
     "version": "0.4.13",
     "build": 18,
     "force": false,

@@ -1,0 +1,122 @@
+[
+  {
+    "version": "0.4.13",
+    "build": 18,
+    "force": false,
+    "notes": "1. 大图预览全面升级 UIScrollView 缩放平移：支持双指缩放、双击定点放大与放大后单指自由拖动（覆盖频道大图、KOL 历史发言与信号附图）\n2. 修复胜率历史订单改价/改判/删单无效问题：已结算单走 update_signal_trade_prices 改入场/出场价并重算盈亏，解除详情页双 Sheet 冲突，支持历史订单长按菜单并实时联动刷新榜单与曲线\n3. 积分曲线 1:1 严格对齐网页端：初始 1000 分（BTC/ETH 100 点、其它 50 点），支持「无杠杆 / 杠杆」切换、止盈分档加权、单日聚合与节点手动点选/步进查看详细交易数据",
+    "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.13-b18/Chenqun-unsigned.ipa",
+    "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.13-b18",
+    "size_bytes": 3741018,
+    "updated_at": "2026-12-23T06:08:00Z"
+  },
+  {
+    "version": "0.4.12",
+    "build": 17,
+    "force": false,
+    "notes": "1. 彻底修复 Discord 频道图片溢出屏幕与矮图被强行放大裁切，按原图真实比例精致展示\n2. 对齐 Discord 原版消息头排列（长昵称截断 + APP 徽标 + 完整日期时间）\n3. 支持 @身份组/@用户/#频道 紫蓝高亮胶囊、Embed 左色条卡片与引用卡片\n4. 进入频道聊天页自动隐藏底部 TabBar，底部消息不再被遮挡",
+    "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.12-b17/Chenqun-unsigned.ipa",
+    "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.12-b17",
+    "size_bytes": 3583773,
+    "updated_at": "2026-12-22T18:19:26Z"
+  },
+  {
+    "version": "0.4.11",
+    "build": 16,
+    "force": false,
+    "notes": "1. Discord 图片因 CDN 签名过期加载失败时，自动向采集器重新采集最新附件 URL 并重载（支持旧历史单条精准回采 + 频道最新 30 条兜底），同时支持点击手动重新采集\n2. 进入频道时后台静默刷新最新 30 条消息签名 URL（对齐采集器网页版）\n3. Discord 图片磁盘缓存键剥离时效签名参数，加载过一次后即使原链接过期也可本地秒开",
+    "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.11-b16/Chenqun-unsigned.ipa",
+    "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.11-b16",
+    "size_bytes": 3540991,
+    "updated_at": "2026-12-22T17:42:15Z"
+  },
+  {
+    "version": "0.4.10",
+    "build": 15,
+    "force": false,
+    "notes": "1. 新增本地磁盘缓存：Discord 频道消息（每频道最近 500 条）、代理图片/头像（200MB LRU 自动淘汰）及信号/胜率快照本地持久化，点进频道 0ms 秒开\n2. 优化编辑消息同步：实时流与重新进入频道时按 messageId 覆写最新正文，离线期间编辑且 seq 不变的消息也能自动校准同步并保留编辑前原文\n3. 设置页新增「通用」入口：支持查看各分类缓存真实大小、按分类清除或一键清除全部缓存，同时收纳外观与刷新率监测设置",
+    "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.10-b15/Chenqun-unsigned.ipa",
+    "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.10-b15",
+    "size_bytes": 3498303,
+    "updated_at": "2026-12-22T17:21:36Z"
+  },
+  {
+    "version": "0.4.9",
+    "build": 14,
+    "force": false,
+    "notes": "1. 底部「频道」Tab 常驻显示；2. 账号未开通 Discord 权限时展示静态骨架 + 磨砂毛玻璃锁定提示卡，不触发任何频道请求，并支持一键重新检测权限即时解锁；3. 频道列表对齐网页端默认 3 个可见服务器白名单",
+    "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.9-b14/Chenqun-unsigned.ipa",
+    "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.9-b14",
+    "size_bytes": 3370051,
+    "updated_at": "2026-12-22T16:38:56Z"
+  },
+  {
+    "version": "0.4.8",
+    "build": 13,
+    "force": false,
+    "notes": "Discord 频道页对齐网页端可见服务器白名单，默认仅显示配置的 3 个服务器，并自动同步云端白名单设置",
+    "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.8-b13/Chenqun-unsigned.ipa",
+    "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.8-b13",
+    "size_bytes": 3326720,
+    "updated_at": "2026-12-22T16:34:52Z"
+  },
+  {
+    "version": "0.4.7",
+    "build": 12,
+    "force": false,
+    "notes": "1. 新增原生 Discord 只读「频道」Tab（需具备 discord 权限）：左侧服务器 Rail + 分组频道目录 + 常用置顶 + SSE 实时消息流 + 历史翻页 + 附件大图双指缩放灯箱\n2. 交易所持仓条接入实时行情本地计算 ROI，实时跳动无延迟\n3. 信号卡片新增主流币种图标角标与做多/做空方向色强化",
+    "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.7-b12/Chenqun-unsigned.ipa",
+    "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.7-b12",
+    "size_bytes": 3318537,
+    "updated_at": "2026-12-22T16:14:46Z"
+  },
+  {
+    "version": "0.4.6",
+    "build": 11,
+    "force": false,
+    "notes": "1. 接入币安 U 本位合约实时行情 WebSocket（@miniTicker + 主币种 @aggTrade），价格与 K 线最新蜡烛实时跳动，告别 5 秒轮询延迟\n2. 修复切后台 1~2 分钟回前台假在线不重连问题：后台超 15 秒回前台自动秒重建业务与行情长连接，并自动补刷信号与最新 K 线",
+    "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.6-b11/Chenqun-unsigned.ipa",
+    "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.6-b11",
+    "size_bytes": 2998373,
+    "updated_at": "2026-12-22T14:24:42Z"
+  },
+  {
+    "version": "0.4.5",
+    "build": 10,
+    "force": false,
+    "notes": "1. 解锁 K 线 WKWebView 的 120Hz ProMotion 渲染上限（关闭 WebKit 60fps 限制）\n2. 新增全局按需 120Hz 触控调度并优化信号抽屉合成性能，慢拖与动画不再被降档至 80Hz\n3. 「设置 → 关于与更新」新增实时 FPS 悬浮开关，可直观查看原生 UI 与 K 线实时帧率\n4. 优化检查更新逻辑，发布后自动刷新 CDN 缓存并并发读取最新清单",
+    "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.5-b10/Chenqun-unsigned.ipa",
+    "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.5-b10",
+    "size_bytes": 2972312,
+    "updated_at": "2026-12-22T13:46:51Z"
+  },
+  {
+    "version": "0.4.4",
+    "build": 9,
+    "force": false,
+    "notes": "1. 胜率页支持按月/按周切换历史周期与榜单排序（顶部原生双 Menu）\n2. KOL 档案右上角新增「发言」半屏/全屏原生抽屉，支持关键词搜索、按日分组、附件大图预览与双指缩放",
+    "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.4-b9/Chenqun-unsigned.ipa",
+    "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.4-b9",
+    "size_bytes": 2938065,
+    "updated_at": "2026-12-22T11:59:36Z"
+  },
+  {
+    "version": "0.4.3",
+    "build": 8,
+    "force": false,
+    "notes": "1. 启用全局 120Hz ProMotion 高刷支持；2. 同屏/看全图三档自动适配 K 线可视区域，不再被抽屉或顶栏遮挡；3. 首屏 K 线增至 500 根并支持左滑自动无限向前加载历史 K 线",
+    "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.3-b8/Chenqun-unsigned.ipa",
+    "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.3-b8",
+    "size_bytes": 2819064,
+    "updated_at": "2026-12-22T07:46:51Z"
+  },
+  {
+    "version": "0.4.2",
+    "build": 7,
+    "force": false,
+    "notes": "1. 新增应用内自动检测更新与一键下载 IPA / 订阅软件源；2. 兼容 iOS 17~26 并接入全新应用图标；3. 支持我的仓位同车标识、长按编辑/设胜负/删除及单指拖右侧价格轴缩放",
+    "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.2-b7/Chenqun-unsigned.ipa",
+    "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.2-b7",
+    "size_bytes": 2798666,
+    "updated_at": "2026-12-22T07:37:00Z"
+  }
+]

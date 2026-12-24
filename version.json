@@ -1,11 +1,11 @@
 {
-  "version": "0.4.18",
-  "build": 23,
+  "version": "0.4.19",
+  "build": 24,
   "force": false,
-  "notes": "1. 信号页卡片、筛选条与主图 K 线气泡清晰区分「已入场」与「未入场」：未入场单改显「差 X.XX%」与虚线进度条，距入场 <1% 暖橙高亮「快到位」，并在待入场筛选下自动按最接近入场排序\n2. 历史已结算订单详情页 K 线补全贯穿发单时间竖线、KOL 头像气泡与结算点浮标，自动拉取覆盖发单~结算的历史区间并居中定焦，支持一键「定位发单」\n3. 详情页头部新增发单时间 / 结算时间（或入场状态） / 持仓耗时信息条，并修复 entry_touched 默认值与数值型布尔解码",
-  "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.18-b23/Chenqun-unsigned.ipa",
-  "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.18-b23",
+  "notes": "1. 信号页双列视图升级为小红书式交错瀑布流，保持原极简苹果卡片质感，彻底消除齐平网格机械感\n2. 右列顶部新增「实时监控」速览卡（已入/快到/待入统计），天然起错且支持一键快捷筛选\n3. 有同车/反向实盘持仓或多档 TP2 的信号自然延展 1 行精简副条，动态矮列优先分配，滚动 120Hz 零跳动",
+  "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.19-b24/Chenqun-unsigned.ipa",
+  "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.19-b24",
   "source_url": "https://raw.githubusercontent.com/xiaoqun666/chenqun-ios-releases/main/apps.json",
-  "size_bytes": 3994600,
-  "updated_at": "2026-12-23T13:50:04Z"
+  "size_bytes": 4018245,
+  "updated_at": "2026-12-24T13:26:43Z"
 }

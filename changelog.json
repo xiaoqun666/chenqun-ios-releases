@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.4.20",
+    "build": 25,
+    "force": false,
+    "notes": "1. 修复 K 线与信号同屏模式下，列表最底部卡片被屏幕底边和 TabBar 挡住、无法继续上滑查看的问题\n2. 同步修正同屏模式滚动条底部指示区域，并防止卡片底部长日期折成两行",
+    "ipa_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.20-b25/Chenqun-unsigned.ipa",
+    "release_url": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/tag/v0.4.20-b25",
+    "size_bytes": 4021418,
+    "updated_at": "2026-12-24T19:46:23Z"
+  },
+  {
     "version": "0.4.19",
     "build": 24,
     "force": false,

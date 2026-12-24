@@ -9,17 +9,17 @@
       "bundleIdentifier": "com.xiaoqun.chenqun",
       "developerName": "xiaoqun",
       "subtitle": "合约信号 · 胜率复盘 · 实时 K 线",
-      "localizedDescription": "1. 信号页双列视图升级为小红书式交错瀑布流，保持原极简苹果卡片质感，彻底消除齐平网格机械感\n2. 右列顶部新增「实时监控」速览卡（已入/快到/待入统计），天然起错且支持一键快捷筛选\n3. 有同车/反向实盘持仓或多档 TP2 的信号自然延展 1 行精简副条，动态矮列优先分配，滚动 120Hz 零跳动",
+      "localizedDescription": "1. 修复 K 线与信号同屏模式下，列表最底部卡片被屏幕底边和 TabBar 挡住、无法继续上滑查看的问题\n2. 同步修正同屏模式滚动条底部指示区域，并防止卡片底部长日期折成两行",
       "iconURL": "https://raw.githubusercontent.com/xiaoqun666/chenqun-ios-releases/main/icon.png",
       "tintColor": "007AFF",
       "versions": [
         {
-          "version": "0.4.19",
-          "buildVersion": "24",
-          "date": "2026-12-24T13:26:43Z",
-          "localizedDescription": "1. 信号页双列视图升级为小红书式交错瀑布流，保持原极简苹果卡片质感，彻底消除齐平网格机械感\n2. 右列顶部新增「实时监控」速览卡（已入/快到/待入统计），天然起错且支持一键快捷筛选\n3. 有同车/反向实盘持仓或多档 TP2 的信号自然延展 1 行精简副条，动态矮列优先分配，滚动 120Hz 零跳动",
-          "downloadURL": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.19-b24/Chenqun-unsigned.ipa",
-          "size": 4018245,
+          "version": "0.4.20",
+          "buildVersion": "25",
+          "date": "2026-12-24T19:46:23Z",
+          "localizedDescription": "1. 修复 K 线与信号同屏模式下，列表最底部卡片被屏幕底边和 TabBar 挡住、无法继续上滑查看的问题\n2. 同步修正同屏模式滚动条底部指示区域，并防止卡片底部长日期折成两行",
+          "downloadURL": "https://github.com/xiaoqun666/chenqun-ios-releases/releases/download/v0.4.20-b25/Chenqun-unsigned.ipa",
+          "size": 4021418,
           "minOSVersion": "17.0"
         }
       ]
